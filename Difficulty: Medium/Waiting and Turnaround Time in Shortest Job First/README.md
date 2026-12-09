@@ -1,0 +1,19 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/calculate-the-average-waiting-time-and-turnaround-time-using-shortest-job-first/1">Waiting and Turnaround Time in Shortest Job First</a></h2><h3>Difficulty Level : Difficulty: Medium</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p data-start="316" data-end="633"><span style="font-size: 14pt;">Given two arrays <strong>arrivalTime[]</strong> and <strong>burstTime[]</strong>, where arrivalTime[i] represents the arrival time of the i<sup>th</sup> process and burstTime[i] represents its burst time, schedule the processes using the Shortest Job First (SJF) scheduling algorithm and return the average waiting time and average turnaround time. </span><span style="font-size: 14pt;">In Shortest Job First (SJF), the processor always selects the arrived process with the smallest burst time. This is a non-preemptive scheduling algorithm, so once a process starts executing, it runs until completion.</span></p>
+<p data-start="861" data-end="873"><span style="font-size: 14pt;">Definitions:</span></p>
+<ul data-start="875" data-end="1064">
+<li data-section-id="10w974r" data-start="875" data-end="946"><span style="font-size: 14pt;"> Completion Time (CT): Time at which a process finishes execution. </span></li>
+<li data-section-id="1lud0u4" data-start="947" data-end="1008"><span style="font-size: 14pt;"> Turnaround Time (TAT): Completion Time − Arrival Time</span></li>
+<li data-section-id="u49fkw" data-start="1009" data-end="1064"><span style="font-size: 14pt;"> Waiting Time (WT): Turnaround Time − Burst Time&nbsp;</span></li>
+</ul>
+<p><span style="font-size: 14pt;"> </span></p>
+<p data-start="1066" data-end="1150"><span style="font-size: 14pt;">Return the average waiting time and average turnaround time as a list of two values.</span></p>
+<p><span style="font-size: 18px;">&nbsp;</span><span style="font-size: 18px;"><strong>Examples:</strong></span></p>
+<pre><span style="font-size: 18px;"><strong>Input: </strong>arrivalTime[] = [0, 0, 0], burstTime[] = [4, 2, 3]
+<strong>Output: </strong>[2.33, 5.33]
+<strong>Explanation:</strong> Since Process 2 has the smallest burst time, it gets executed first. Hence, Completion time = 2 Next Process 3, has burst time of 3, hence it gets executed. Completion time = 2 + 3 = 5. Process 1, has burst time of 4, hence it gets executed. Completion time = 5 + 4 = 9. Turnaround time = Completion Time - Arrival time So, Process 1, Turnaround time = 9 - 0 = 9 Process 2, Turnaround time = 2 - 0 = 2
+Process 3, Turnaround time = 5 - 0 = 5 Waiting time = Turnaround time - Burst Time So, Process 1, Waiting time = 9 - 4 = 5 Process 2, Waiting time = 2 - 2 = 0 Process 3, Waiting time = 5 - 3 = 2 Average waiting time = (5 + 0 + 2)/3 = 2.33 Average t turnaround time = (9 + 2 + 5)/3 = 5.33<br><img src="https://media.geeksforgeeks.org/img-practice/prod/addEditProblem/930956/Web/Other/blobid0_1784713334.jpg" width="893" height="185"></span></pre>
+<pre><span style="font-size: 18px;"><strong>Input: </strong>arrivalTime[] = [0, 2, 4], burstTime[] = [5, 2, 1]
+<strong>Output: </strong>[1.67, 4.33]
+<strong>Explanation: </strong></span><span style="font-size: 18px;">Process 1 executes from time 0 to 5. At time 5, both Process 2 and Process 3 have arrived. Since Process 3 has the smaller burst time, it executes next and completes at time 6. Finally, Process 2 executes and completes at time 8. Waiting times are [0, 4, 1] and turnaround times are [5, 6, 2].
+Average Waiting Time = (0 + 4 + 1) / 3 = 1.67 Average Turnaround Time = (5 + 6 + 2) / 3 = 4.33</span></pre>
+</div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Greedy</code>&nbsp;
